@@ -108,5 +108,5 @@ This project demonstrates the design and verification of an **8-bit Arithmetic L
 
 
 
-**Bishesh Paudel**  
-**Roll No.:** 079BEI016
+Ashutosh  kumar Sah
+Roll no:-079BEI009
